@@ -1,0 +1,380 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>The Leaf - Cafe and Brew | E-7, Arera Colony, Bhopal</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,500;0,9..144,600;0,9..144,700;1,9..144,500&family=JetBrains+Mono:wght@400;500&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <header class="site-header">
+    <div class="container header-inner">
+      <a href="#top" class="wordmark" aria-label="The Leaf Cafe and Brew Home">
+        <span class="wordmark-title">The Leaf</span>
+        <span class="wordmark-sub">Cafe &amp; Brew • Arera Colony</span>
+      </a>
+
+      <nav class="nav-links" aria-label="Main navigation">
+        <a href="#about">About</a>
+        <a href="#menu">Full Menu</a>
+        <a href="#vibe">Space &amp; Vibe</a>
+        <a href="#reviews">Photos &amp; Reviews</a>
+        <a href="#visit">Visit &amp; Book</a>
+      </nav>
+
+      <div class="header-actions">
+        <span id="liveStatusPill" class="status-pill">
+          <span class="status-dot"></span>
+          <span id="liveStatusText">Open • Until 11:30 PM</span>
+        </span>
+        <button type="button" id="openTrayBtn" class="btn btn-tray">
+          Order Tray <span id="trayBadge" class="tray-count">0</span>
+        </button>
+        <button type="button" id="mobileMenuBtn" class="mobile-menu-btn" aria-expanded="false">Menu</button>
+      </div>
+    </div>
+    <div id="mobileDrawer" class="mobile-drawer">
+      <a href="#about" class="mobile-nav-link">About</a>
+      <a href="#menu" class="mobile-nav-link">Full Menu</a>
+      <a href="#vibe" class="mobile-nav-link">Space &amp; Vibe</a>
+      <a href="#reviews" class="mobile-nav-link">Photos &amp; Reviews</a>
+      <a href="#visit" class="mobile-nav-link">Visit &amp; Book</a>
+    </div>
+  </header>
+
+  <main id="top">
+    <!-- Hero -->
+    <section class="hero">
+      <div class="container hero-grid">
+        <div>
+          <div class="eyebrow">1st Floor, E7/161 • Arera Colony, Bhopal</div>
+          <h1>Slow mornings, specialty brews, and <em>warm plates</em> in E-7.</h1>
+          <p class="hero-copy">
+            A 100% Pure Veg neighbourhood cafe built around specialty coffee, calm conversations, and comfort food done right, from signature baked mac &amp; cheese and paninis to 18-hour cold brews and plant-milk lattes.
+          </p>
+          <div class="hero-ctas">
+            <a href="#visit" class="btn btn-primary">Reserve a Table</a>
+            <a href="#menu" class="btn btn-outline">Explore the Menu</a>
+          </div>
+          <div class="hero-facts">
+            <div>
+              <div class="fact-val">4.8 ★</div>
+              <div class="fact-label">1,286+ Google ratings</div>
+            </div>
+            <div>
+              <div class="fact-val">100% Veg</div>
+              <div class="fact-label">Vegan &amp; plant-milk options</div>
+            </div>
+            <div>
+              <div class="fact-val">₹1,000</div>
+              <div class="fact-label">Average for two</div>
+            </div>
+          </div>
+        </div>
+
+        <figure class="hero-media" style="margin:0;">
+          <img src="https://dt4l9bx31tioh.cloudfront.net/eazymedia/restaurant/711478/restaurant2697c5277bbf95.jpg?width=818&height=450&mode=fit" alt="Indoor velvet sofa and wooden table seating at The Leaf - Cafe and Brew in Arera Colony, Bhopal" />
+          <figcaption class="hero-caption">
+            <span>Actual indoor seating at The Leaf (E-7, Arera Colony)</span>
+            <span class="mono">11:00 AM - 11:30 PM</span>
+          </figcaption>
+        </figure>
+      </div>
+    </section>
+
+    <!-- About -->
+    <section id="about" class="section section-alt">
+      <div class="container about-grid">
+        <div class="about-photo">
+          <img src="https://dt4l9bx31tioh.cloudfront.net/eazymedia/restaurant/711478/restaurant3697c5277ebfc7.jpg?width=750&mode=fit" alt="Bakery display counter, ladder bookshelf, and botanical wall mural at The Leaf Cafe and Brew" />
+        </div>
+        <div>
+          <div class="eyebrow">About The Leaf</div>
+          <h2>A calm first-floor hideout in the heart of Arera Colony.</h2>
+          <p class="section-sub" style="margin-top:12px;">
+            Tucked on the 1st floor at E7/161, The Leaf was built for people who want a real cafe, not a rushed food court. Whether you are bringing your laptop for a quiet afternoon, catching up with friends over baked mac &amp; cheese and Alfredo pasta, or dropping in with your dog on the plant-lined balcony, our team greets you with a smile.
+          </p>
+          <div class="amenities-grid">
+            <div class="amenity-item">
+              <strong>100% Pure Veg Kitchen</strong>
+              Strictly vegetarian menu with a wide array of vegan-friendly dishes and herbal tisanes.
+            </div>
+            <div class="amenity-item">
+              <strong>Custom Plant Milks</strong>
+              Swap dairy for Lactose-Free (+₹59), Soya (+₹59), Oat (+₹89), or Almond Milk (+₹89).
+            </div>
+            <div class="amenity-item">
+              <strong>Free Wi-Fi &amp; Laptop Friendly</strong>
+              Indoor velvet booths and wooden tables suited for solo dining and remote work.
+            </div>
+            <div class="amenity-item">
+              <strong>Pet Friendly &amp; Valet Parking</strong>
+              Dogs allowed indoors and on the balcony; wheelchair accessible with valet and street parking.
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Complete Google Maps Menu -->
+    <section id="menu" class="section">
+      <div class="container">
+        <div class="section-head">
+          <div>
+            <div class="eyebrow">Cafe Menu</div>
+            <h2>Every brew, panini, pizza &amp; cooler</h2>
+            <p class="section-sub">Browse our full menu across 8 categories, filter by dietary preference, or add dishes to your Order Tray to estimate your table bill.</p>
+          </div>
+        </div>
+
+        <div class="menu-controls">
+          <div class="tabs" role="tablist" aria-label="Menu categories">
+            <button type="button" class="tab-btn active" data-cat="all">All Items</button>
+            <button type="button" class="tab-btn" data-cat="sandwiches">Sandwiches &amp; Paninis (9)</button>
+            <button type="button" class="tab-btn" data-cat="pizzas">Hand-Crafted Pizzas (9)</button>
+            <button type="button" class="tab-btn" data-cat="kitchen">Pastas &amp; Kitchen (12)</button>
+            <button type="button" class="tab-btn" data-cat="espresso">Artisanal Coffee (16)</button>
+            <button type="button" class="tab-btn" data-cat="signatures">Signature Coffees (18)</button>
+            <button type="button" class="tab-btn" data-cat="coldbrew">Cold Brew &amp; Frappes (15)</button>
+            <button type="button" class="tab-btn" data-cat="teas">Organic &amp; Iced Teas (18)</button>
+            <button type="button" class="tab-btn" data-cat="shakes">Shakes &amp; Mocktails (29)</button>
+          </div>
+
+          <div class="menu-filter-bar">
+            <span id="menuCountLabel" class="mono" style="color:var(--forest); font-weight:600;">Showing 116 items</span>
+            <div class="menu-right-controls">
+              <select id="dietFilter" class="select-input" aria-label="Dietary filter">
+                <option value="all">All Pure Veg Items</option>
+                <option value="bestseller">Crowd Favourites</option>
+                <option value="vegan">Vegan / Plant-Milk Friendly</option>
+              </select>
+              <input id="menuSearch" type="search" class="search-input" placeholder="Search panini, cold brew, mojito, kahwa..." aria-label="Search menu" />
+            </div>
+          </div>
+        </div>
+
+        <div id="menuGrid" class="menu-grid"></div>
+
+        <div class="addons-card">
+          <div>
+            <strong>Food Extras &amp; Add-Ons:</strong><br />
+            Extra Cheese Slice (+₹29) • Add Paneer (+₹39) • Pesto Drizzle (+₹39) • Extra Pizza Toppings: Onion, Bell Peppers, Olives, Corn, or Mushroom (+₹29) • Dip &amp; Sauce Platter: Chipotle, Mint Mayo, Thousand Island, or Hummus (+₹39) • Make It A Meal: Salted Fries &amp; Aerated Beverage (+₹149)
+          </div>
+          <div>
+            <strong>Coffee Milk &amp; Barista Customizations:</strong><br />
+            Lactose-Free Milk (+₹59) • Soya Milk (+₹59) • Oat Milk (+₹89) • Almond Milk (+₹89) • Artisanal Syrups: Hazelnut, Caramel, French Vanilla, Irish Cream (+₹49)
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Mood & Space -->
+    <section id="vibe" class="section section-alt">
+      <div class="container">
+        <div class="section-head">
+          <div>
+            <div class="eyebrow">Pick Your Corner</div>
+            <h2>Real spaces inside The Leaf</h2>
+            <p class="section-sub">Switch tabs to preview actual photos of our seating zones and see what regulars order for each occasion.</p>
+          </div>
+        </div>
+
+        <div class="mood-tabs">
+          <button type="button" class="mood-btn active" data-mood="work">Laptop &amp; Solo Coffee</button>
+          <button type="button" class="mood-btn" data-mood="date">Evening Balcony Date</button>
+          <button type="button" class="mood-btn" data-mood="pets">Daytime Patio &amp; Pets</button>
+        </div>
+
+        <div id="moodPanel" class="mood-panel"></div>
+      </div>
+    </section>
+
+    <!-- Real Google Maps & Cafe Photos + Reviews -->
+    <section id="reviews" class="section">
+      <div class="container">
+        <div class="section-head">
+          <div>
+            <div class="eyebrow">Real Cafe Photography &amp; Guest Reviews</div>
+            <h2>Actual dishes &amp; corners from E-7, Arera Colony</h2>
+          </div>
+        </div>
+
+        <div class="gallery-grid">
+          <figure class="gallery-card">
+            <img src="https://img.magicpin.com/10064977_store_images_8.webp" alt="Signature Baked Mac and Cheese served with toasted garlic bread at The Leaf" />
+            <figcaption>Signature Oven-Baked Mac &amp; Cheese served with garlic bread on a wooden board.</figcaption>
+          </figure>
+          <figure class="gallery-card">
+            <img src="https://img.magicpin.com/10064977_store_images_9.webp" alt="Spaghetti Aglio e Olio with cherry tomatoes and olives beside The Leaf menu" />
+            <figcaption>Spaghetti Aglio e Olio with cherry tomatoes and olives next to The Leaf menu.</figcaption>
+          </figure>
+          <figure class="gallery-card">
+            <img src="https://img.magicpin.com/10064977_store_images_4.webp" alt="Hand-crafted Paneer Pizza on The Leaf branded parchment platter" />
+            <figcaption>Freshly baked Paneer Pizza served on The Leaf branded parchment paper.</figcaption>
+          </figure>
+          <figure class="gallery-card">
+            <img src="https://dt4l9bx31tioh.cloudfront.net/eazymedia/restaurant/711478/restaurant0697c527765e99.jpg?width=750&mode=fit" alt="Hot Cappuccino with rosetta latte art served at The Leaf" />
+            <figcaption>Hot cappuccino with rosetta latte art poured fresh at our espresso bar.</figcaption>
+          </figure>
+          <figure class="gallery-card">
+            <img src="https://dt4l9bx31tioh.cloudfront.net/eazymedia/restaurant/711478/restaurant4697c52780ac6e.jpg?width=750&mode=fit" alt="Burnt-orange velvet booth seating and dark green walls at The Leaf" />
+            <figcaption>Cozy burnt-orange velvet corner booth with warm gallery lighting.</figcaption>
+          </figure>
+          <figure class="gallery-card">
+            <img src="https://img.magicpin.com/10064977_store_images_13.webp" alt="Evening exterior view of The Leaf Cafe and Brew first floor balcony and neon sign" />
+            <figcaption>First-floor evening balcony at E7/161 with The Leaf illuminated sign.</figcaption>
+          </figure>
+        </div>
+
+        <div class="reviews-grid">
+          <article class="review-card">
+            <div class="review-stars">★★★★★</div>
+            <p class="review-quote">"Food is great, mac n cheese was so good (much better than other fancy cafes). Staff is very friendly and ambience is really good."</p>
+            <div class="review-author">- Nishika Jain • Google Review</div>
+          </article>
+          <article class="review-card">
+            <div class="review-stars">★★★★★</div>
+            <p class="review-quote">"Had an amazing, chill time at The Leaf! We ordered the sandwich, cheese poppers, and hot coffee, and every single item was delicious. Shoutout to Vini for welcoming us cordially."</p>
+            <div class="review-author">- Akanksha Y. • Google Review</div>
+          </article>
+          <article class="review-card">
+            <div class="review-stars">★★★★★</div>
+            <p class="review-quote">"Enjoyed a perfectly brewed cappuccino at The Leaf, club sandwich was awesome, ambience was cozy and light."</p>
+            <div class="review-author">- Verified Guest • Google Maps Review</div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Visit & Book -->
+    <section id="visit" class="section section-alt">
+      <div class="container visit-grid">
+        <div class="info-card">
+          <div class="eyebrow">Visit Us</div>
+          <h2 style="font-size:1.8rem; color:var(--forest); margin-bottom:10px;">Find us in E-7</h2>
+          <div class="info-row">
+            <div class="info-label">Address</div>
+            <div class="info-value">1st Floor, E7/161, E-7, Arera Colony, Bhopal, Madhya Pradesh 462016</div>
+          </div>
+          <div class="info-row">
+            <div class="info-label">Opening Hours</div>
+            <div class="info-value">Monday - Sunday • 11:00 AM - 11:30 PM</div>
+          </div>
+          <div class="info-row">
+            <div class="info-label">Phone / WhatsApp</div>
+            <div class="info-value"><a href="tel:+917000109775" style="text-decoration:underline;">+91 70001 09775</a></div>
+          </div>
+          <div class="info-row">
+            <div class="info-label">Parking &amp; Access</div>
+            <div class="info-value">Valet &amp; free street parking • Wheelchair accessible • Dogs allowed inside &amp; outside</div>
+          </div>
+          <div style="display:flex; flex-wrap:wrap; gap:10px; margin-top:18px;">
+            <a href="https://maps.google.com/maps?cid=12904587202517783546" target="_blank" rel="noopener noreferrer" class="btn btn-primary">Open in Google Maps</a>
+            <a href="tel:+917000109775" class="btn btn-outline">Call Cafe</a>
+          </div>
+        </div>
+
+        <div class="book-card">
+          <div class="eyebrow">Table Reservation</div>
+          <h2 style="font-size:1.8rem; color:var(--forest); margin-bottom:6px;">Hold a table</h2>
+          <p class="section-sub" style="margin:0 0 18px;">Reserve indoor velvet sofa seating or the plant-lined balcony for dates, study sessions, or group hangouts.</p>
+
+          <form id="bookingForm" novalidate>
+            <div class="form-grid">
+              <div class="form-field">
+                <label for="guestName">Your Name</label>
+                <input id="guestName" type="text" placeholder="e.g., Anuj Mishra" required />
+              </div>
+              <div class="form-field">
+                <label for="guestPhone">Phone Number</label>
+                <input id="guestPhone" type="tel" placeholder="10-digit mobile" required />
+              </div>
+              <div class="form-field">
+                <label for="visitDate">Date</label>
+                <input id="visitDate" type="date" required />
+              </div>
+              <div class="form-field">
+                <label for="visitTime">Time Slot</label>
+                <select id="visitTime">
+                  <option value="11:30 AM">11:30 AM (Morning)</option>
+                  <option value="1:30 PM">1:30 PM (Lunch)</option>
+                  <option value="4:30 PM">4:30 PM (Coffee Hour)</option>
+                  <option value="7:30 PM" selected>7:30 PM (Evening)</option>
+                  <option value="9:30 PM">9:30 PM (Late Dinner)</option>
+                </select>
+              </div>
+              <div class="form-field">
+                <label for="guestCount">Guests</label>
+                <select id="guestCount">
+                  <option value="1">1 Guest (Solo)</option>
+                  <option value="2" selected>2 Guests</option>
+                  <option value="4">4 Guests</option>
+                  <option value="6+">6+ Guests (Group)</option>
+                </select>
+              </div>
+              <div class="form-field">
+                <label for="seatingZone">Seating Preference</label>
+                <select id="seatingZone">
+                  <option value="Indoor Velvet Sofa">Indoor Velvet Sofa</option>
+                  <option value="Plant-Lined Balcony">Plant-Lined Balcony</option>
+                  <option value="Quiet Corner Booth">Quiet Corner Booth</option>
+                </select>
+              </div>
+              <div class="form-field full">
+                <label for="bookingNotes">Notes / Pre-selected Items (Optional)</label>
+                <textarea id="bookingNotes" rows="2" placeholder="Milk preference, bringing a pet, or items attached from your Order Tray..."></textarea>
+              </div>
+            </div>
+            <div id="formError" class="form-error"></div>
+            <div style="margin-top:16px;">
+              <button type="submit" class="btn btn-primary">Confirm Table Request</button>
+            </div>
+          </form>
+
+          <div id="bookingConfirm" class="booking-confirm">
+            <strong style="color:var(--forest); display:block; margin-bottom:4px;">Table Request Ready!</strong>
+            <p id="confirmSummary" style="margin:0 0 12px; font-size:0.9rem;"></p>
+            <div style="display:flex; flex-wrap:wrap; gap:10px;">
+              <button type="button" id="copyBookingBtn" class="btn btn-outline" style="padding:8px 13px; font-size:0.84rem;">Copy WhatsApp Text</button>
+              <a id="whatsappLink" href="https://wa.me/917000109775" target="_blank" rel="noopener noreferrer" class="btn btn-primary" style="padding:8px 13px; font-size:0.84rem;">Send on WhatsApp</a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <div class="container footer-inner">
+      <div><strong>The Leaf - Cafe and Brew</strong> • 1st Floor, E7/161, E-7, Arera Colony, Bhopal</div>
+      <div class="mono">100% PURE VEG • +91 70001 09775</div>
+    </div>
+  </footer>
+
+  <!-- Order Tray Modal -->
+  <div id="trayModal" class="modal-backdrop" role="dialog" aria-modal="true" aria-labelledby="trayTitle">
+    <div class="modal-box">
+      <div style="display:flex; justify-content:space-between; align-items:center; margin-bottom:14px;">
+        <h3 id="trayTitle" style="font-size:1.35rem; color:var(--forest);">Your Table Order Estimator</h3>
+        <button type="button" id="closeTrayBtn" class="qty-btn" aria-label="Close tray">✕</button>
+      </div>
+      <div id="trayItems"></div>
+      <div style="display:flex; justify-content:space-between; align-items:center; padding-top:14px; border-top:1px solid var(--border); margin-top:14px;">
+        <strong>Estimated Total</strong>
+        <strong id="trayTotal" class="mono" style="font-size:1.05rem; color:var(--forest);">₹0</strong>
+      </div>
+      <div style="display:flex; gap:10px; margin-top:16px; flex-wrap:wrap;">
+        <button type="button" id="applyToBookingBtn" class="btn btn-primary">Attach to Reservation</button>
+        <button type="button" id="clearTrayBtn" class="btn btn-outline">Clear</button>
+      </div>
+    </div>
+  </div>
+
+  <div id="toast" class="toast" role="status" aria-live="polite"></div>
+
+  <script src="script.js"></script>
+</body>
+</html>
